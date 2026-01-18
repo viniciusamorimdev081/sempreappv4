@@ -1,0 +1,136 @@
+@media (max-width: 1900px){
+   #pain, #solution, #steps, #difference, #advantage, #targetAudience{
+        padding: 50px 5%;
+    }
+}
+
+@media (max-width: 1500px){
+   .boxAdvantage{
+    height: 240px;
+   }
+
+   .cardTA {
+    height: 370px;
+   }
+}
+
+@media (max-width:1100px) {
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 50px 10%;
+        gap: 80px;
+    }
+
+    #headerTxt h1{
+        font-size: 40px;
+    }
+
+    #headerTxt p{
+        font-size: 14px;
+    }
+
+    #headerTxt{
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    #headerServiceExample{
+        width: 100%;
+    }
+
+    #pain h2, #solution h2, #steps h2, #difference h2, #advantage h2, #targetAudience h2{
+        width: 100%;
+        font-size: 25px;
+    }
+
+    .boxPain{
+        flex-direction: column;
+    }
+
+    .cardPain{
+        width: 100%;
+    }
+
+    .gridSteps{
+        flex-direction: column;
+    }
+
+    .boxSteps{
+        width: 100%;
+    }
+
+    .gridDifference{
+        flex-direction: column;
+    }
+
+    .gridCardResultadoDifference{
+        flex-direction: column;
+    }
+    .card02D span{
+        font-size: 20px;
+    }
+
+    .boxDifference{
+        width: 100%;
+    }
+
+    .gridAdvantage{
+        flex-direction: column;
+    }
+
+    .boxAdvantage{
+        width: 100%;
+        height: auto;
+    }
+
+    .gridCard2Advantage{
+        flex-direction: column;
+    }
+
+    .cardCard2Advantage{
+        width: 100%;
+    }
+
+    .gridTA{
+        flex-direction: column;
+    }
+
+    .cardTA{
+        width: 100%;
+        height: auto;
+    }
+
+    .msgTA{
+        font-size: 20px;
+        width: 100%;
+    }
+
+    #cta{
+
+        margin: 50px 5%;
+    }
+
+    .caixaCta{
+        padding: 40px;
+    }
+
+    .caixaCta h2{
+        font-size: 25px;
+        width: 100%;
+    }
+
+    .caixaCta p{
+        font-size: 16px;
+    }
+
+    .flexCtaInter{
+        flex-direction: column;
+    }
+
+    .caixaCta button{
+        color: black;
+        padding: 14px 40px;
+    }
+}

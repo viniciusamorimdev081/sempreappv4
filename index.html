@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SempreApp</title>
+
+    <!--IMPORTANDO FONTE ROBOTO-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--IMPORTAÇÃO DA BIBLIOTECA DE ICONS DO BOOTSTRAP-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!--IMPORTAÇÃO BIBLIOTECA AOS ANIMATION-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="main.css" />
+    <!-- <link rel="stylesheet" href="responsive.css" /> -->
+    <link rel="stylesheet" href="mobileFirst.css">
+  </head>
+  <body>
+    <main>
+      <!---------------------------------------->
+      <!--header-->
+      <!---------------------------------------->
+      <header>
+        <!---------------------------------------->
+        <!--texto do header-->
+        <!---------------------------------------->
+        <div data-aos="fade-right" data-aos-duration="1500" id="headerTxt">
+          <span>Sistema Inteligente para Clínicas</span>
+          <h1>
+            Agendamentos automáticos <span class="bold">24h</span> para sua
+            clínica de estética
+          </h1>
+          <p>
+            Um sistema inteligente que atende suas clientes, agenda horários e
+            envia lembretes automaticamente — sem depender do WhatsApp.
+          </p>
+          <button
+            onclick="window.open('https://app.gptmaker.ai/widget/3ED5EDF04D3DA3CC137A3E9592E7D505/iframe', '_blank')"
+          >
+            Quero ver como funciona<i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+
+        <!---------------------------------------->
+        <!--CAIXA DEMONSTRATIVA DE AGENDAMENTO-->
+        <!---------------------------------------->
+        <div
+          data-aos="flip-right"
+          data-aos-duration="1500"
+          id="headerServiceExample"
+        >
+          <div id="floating">100% Automático</div>
+
+          <!--CAIXA MENSAGEM CLIENTE-->
+          <div id="serviceExample1">
+            <div class="imgService1">
+              <img src="img/atendente.png" width="25" alt="" />
+            </div>
+            <div class="txtService">
+              <span style="font-weight: bold; color: #be9978">Cliente</span>
+              <span>"Quero agendar uma limpeza de pele"</span>
+            </div>
+          </div>
+          <!--CAIXA MENSAGEM CLIENTE-->
+
+          <div class="separator"></div>
+
+          <!--CAIXA MENSAGEM ATENDIMENTO VIRTUAL-->
+          <div id="serviceExample2">
+            <div id="imgService2">
+              <img src="img/chat.png" alt="" width="35" />
+            </div>
+            <div class="txtService">
+              <span style="font-weight: bold; color: #8b7355"
+                >Atendente Virtual</span
+              >
+              <span>"Perfeito! Temos horários disponíveis..."</span>
+            </div>
+          </div>
+          <!--CAIXA MENSAGEM ATENDIMENTO VIRTUAL-->
+
+          <div class="separator"></div>
+
+          <!--CAIXA MENSAGEM DE CONFIRMAÇÃO DE AGENDAMENTO-->
+          <div id="serviceExample3">
+            <div id="imgService3">
+              <img src="img/check.png" alt="" />
+            </div>
+            <div class="txtService">
+              <span style="color: #5a8f6e; font-weight: bold">Confirmado!</span>
+              <span>Quinta-feira, 14h • Limpeza de Pele</span>
+            </div>
+          </div>
+          <!--CAIXA MENSAGEM DE CONFIRMAÇÃO DE AGENDAMENTO-->
+        </div>
+      </header>
+
+      <!---------------------------------------->
+      <!--pain / dor-->
+      <!---------------------------------------->
+      <section id="pain">
+        <!--ESTRUTURA DO SUBTITULO-->
+        <div class="subTitlePain">
+          <div data-aos="fade-up" class="infoPain">
+            <i class="bi bi-info-circle"></i>
+            <span>Você se identifica?</span>
+          </div>
+
+          <h2 data-aos="fade-up">
+            Se você trabalha assim,
+            <span class="boldPain">sabe como é cansativo</span>
+          </h2>
+        </div>
+
+        <!--ESTRUTURA DOS CARDS-->
+        <div class="boxPain">
+          <div data-aos="fade-up" class="cardPain">
+            <div>
+              <i class="bi bi-chat"></i>
+            </div>
+
+            <div class="txtCardPain">
+              <span>WhatsApp lotado de mensagens</span>
+              <span class="delicate">
+                Você passa o dia respondendo "qual horário tem disponível?"
+                enquanto tenta atender suas clientes.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-up" class="cardPain">
+            <div>
+              <i class="bi bi-clock"></i>
+            </div>
+
+            <div class="txtCardPain">
+              <span>Clientes querendo agendar fora do horário</span>
+              <span class="delicate">
+                Às 23h, no domingo, no feriado... E quando você demora para responder, elas marcam em outro lugar.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-up" class="cardPain">
+            <div>
+              <i class="bi bi-calendar-x"></i>
+            </div>
+            <div class="txtCardPain">
+              <span>Faltas e cancelamentos de última hora</span>
+              <span class="delicate">
+                Clientes esquecem do horário, não aparecem, e você fica com um buraco na agenda.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-up" class="cardPain">
+            <div>
+              <i class="bi bi-emoji-frown"></i>
+            </div>
+            <div class="txtCardPain">
+              <span>Agenda desorganizada</span>
+              <span class="delicate">
+                Horários duplicados, anotações perdidas, confusão com datas... O caos diário que ninguém merece.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!--ultimo card da section-->
+        <div class="card2Pain">
+          <span>
+            "Você não abriu uma clínica para ficar o dia todo no celular."
+          </span>
+          <p>
+            Seu tempo deveria ser para atender, não para responder mensagens.
+          </p>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!--solution / solução-->
+      <!---------------------------------------->
+      <section id="solution">
+        <!--ESTRUTURA DO SUBTITULO-->
+        <div class="subTitleSolution">
+          <div data-aos="fade-up" class="infoSolution">
+            <i class="bi bi-check-circle"></i>
+            <span>A solução</span>
+          </div>
+
+          <h2 data-aos="fade-up">
+            Um sistema completo
+            <span class="boldSolution">que trabalha por você</span>
+          </h2>
+
+          <p data-aos="fade-up" class="delicate">
+            Imagine ter uma assistente que nunca dorme, nunca erra e está sempre
+            disponível para suas clientes.
+          </p>
+        </div>
+
+        <!--ESTRUTURA CARDS SOLUCTION-->
+        <div class="gridSoluction">
+          <div data-aos="fade-right" class="cardSoluction">
+            <div>
+              <i class="bi bi-globe"></i>
+            </div>
+
+            <div class="txtCardSoluction">
+              <span>Site profissional</span>
+              <span class="delicate">
+                Sua clínica com presença online elegante e moderna, pronta para
+                receber clientes.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" class="cardSoluction">
+            <div>
+              <i class="bi bi-robot"></i>
+            </div>
+
+            <div class="txtCardSoluction">
+              <span>Atendente virtual inteligente</span>
+              <span class="delicate">
+                Uma assistente que conversa naturalmente com suas clientes,
+                entende o que elas precisam e agenda automaticamente.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-right" class="cardSoluction">
+            <div>
+              <i class="bi bi-clock"></i>
+            </div>
+
+            <div class="txtCardSoluction">
+              <span>Atendimento 24 horas</span>
+              <span class="delicate">
+                Suas clientes podem agendar a qualquer momento, inclusive de
+                madrugada, no fim de semana ou feriado.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" class="cardSoluction">
+            <div>
+              <i class="bi bi-calendar-event"></i>
+            </div>
+
+            <div class="txtCardSoluction">
+              <span>Integração com Google Agenda</span>
+              <span class="delicate">
+                Todos os agendamentos aparecem direto na sua agenda, organizados
+                e sem conflitos de horário.
+              </span>
+            </div>
+          </div>
+
+          <div data-aos="fade-right" class="cardSoluction">
+            <div>
+              <i class="bi bi-envelope"></i>
+            </div>
+
+            <div class="txtCardSoluction">
+              <span>Confirmação automática por e-mail</span>
+              <span class="delicate">
+                A cliente recebe o convite do agendamento no e-mail dela, com
+                todos os detalhes.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!--ultimo card da section-->
+        <div class="card2Soluction">
+          <span> Sem termos técnicos, sem complicação. </span>
+          <p>Você não precisa entender de tecnologia para usar.</p>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!--Steps / passos-->
+      <!---------------------------------------->
+      <section id="steps">
+        <h2 data-aos="fade-up">Como funciona <span class="bold">na prática</span></h2>
+        <p class="delicate">Simples para você. Simples para sua cliente.</p>
+
+        <div class="gridSteps">
+          <div data-aos="flip-left" class="boxSteps">
+            <div class="iconBoxSteps">
+              <i class="bi bi-hand-index-thumb"></i>
+
+              <div class="numberIconBoxSteps">01</div>
+            </div>
+
+            <div class="textBoxSteps">
+              <h3>Conversa com a atendente virtual</h3>
+              <span
+                >A assistente inteligente pergunta o que ela precisa e mostra os
+                serviços disponíveis.</span
+              >
+            </div>
+          </div>
+
+          <div data-aos="flip-left" class="boxSteps">
+            <div class="iconBoxSteps">
+              <i class="bi bi-chat"></i>
+
+              <div class="numberIconBoxSteps">02</div>
+            </div>
+
+            <div class="textBoxSteps">
+              <h3>Escolhe o horário disponível</h3>
+              <span
+                >A cliente vê os horários livres e escolhe o melhor para ela,
+                sem esperar resposta.</span
+              >
+            </div>
+          </div>
+
+          <div data-aos="flip-left" class="boxSteps">
+            <div class="iconBoxSteps">
+              <i class="bi bi-calendar-check"></i>
+
+              <div class="numberIconBoxSteps">03</div>
+            </div>
+
+            <div class="textBoxSteps">
+              <h3>Agendamento confirmado</h3>
+              <span
+                >Automaticamente, ela recebe a confirmação e você recebe o aviso
+                na sua agenda.</span
+              >
+            </div>
+          </div>
+
+          <div data-aos="flip-left" class="boxSteps">
+            <div class="iconBoxSteps">
+              <i class="bi bi-bell"></i>
+
+              <div class="numberIconBoxSteps">04</div>
+            </div>
+
+            <div class="textBoxSteps">
+              <h3>A cliente entra no seu site</h3>
+              <span
+                >Ela encontra seu site profissional, com todas as informações da
+                sua clínica.</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="card2Steps">
+          <span class="titlec2">Tudo isso acontece</span> <br />
+          <span class="msgc2">sem você precisar fazer nada</span>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!--difference / diferença-->
+      <!---------------------------------------->
+      <section id="difference">
+        <div data-aos="fade-up" class="infoPain">
+          <i class="bi bi-star"></i>
+          <span>Diferencial exclusivo</span>
+        </div>
+
+        <h2 data-aos="fade-up">
+          Follow-ups automáticos que <span class="bold">fazem a diferença</span>
+        </h2>
+
+        <div class="gridDifference">
+          <!----------------box---------------->
+          <div data-aos="fade-up" class="boxDifference">
+            <div class="iconBoxDifference">
+              <i class="bi bi-chat"></i>
+            </div>
+
+            <div class="txtBoxDifference">
+              <h3>Confirmação automática</h3>
+              <span
+                >Assim que a cliente agenda, ela recebe uma confirmação por
+                e-mail e mensagem.</span
+              >
+            </div>
+          </div>
+
+          <!----------------box---------------->
+          <div data-aos="fade-up" class="boxDifference">
+            <div class="iconBoxDifference">
+              <i class="bi bi-bell"></i>
+            </div>
+
+            <div class="txtBoxDifference">
+              <h3>Lembretes antes do atendimento</h3>
+              <span
+                >A cliente recebe avisos no dia anterior e no dia do
+                procedimento. Sem esquecer.</span
+              >
+            </div>
+          </div>
+
+          <!----------------box---------------->
+          <div data-aos="fade-up" class="boxDifference">
+            <div class="iconBoxDifference">
+              <i class="bi bi-heart"></i>
+            </div>
+
+            <div class="txtBoxDifference">
+              <h3>Mensagens pós-procedimento</h3>
+              <span
+                >Agradecimento, cuidados e convite para retorno. Sua cliente se
+                sente especial.</span
+              >
+            </div>
+          </div>
+
+          <!----------------box---------------->
+          <div data-aos="fade-up" class="boxDifference">
+            <div class="iconBoxDifference">
+              <i class="bi bi-people"></i>
+            </div>
+
+            <div class="txtBoxDifference">
+              <h3>Reativação de clientes antigos</h3>
+              <span
+                >Clientes que não aparecem há tempo recebem convites para
+                voltar.</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div id="cardResultadoDifference">
+          <div>
+            <h3>Resultado?</h3>
+          </div>
+
+          <div class="gridCardResultadoDifference">
+            <div class="card02D">
+              <i class="bi bi-graph-up"></i>
+              <span>Redução de faltas</span>
+            </div>
+
+            <div class="card02D">
+              <i class="bi bi-people"></i>
+              <span>Mais retorno de clientes</span>
+            </div>
+
+            <div class="card02D">
+              <i class="bi bi-clock"></i>
+              <span>Menos trabalho manual</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!--advantage / vantagem-->
+      <!---------------------------------------->
+      <section id="advantage">
+        <h2 data-aos="fade-up">O que você ganha <span class="bold">com esse sistema</span></h2>
+
+        <div class="gridAdvantage">
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-clock"></i>
+            <h3>Atendimento 24 horas</h3>
+            <span class="delicate"
+              >Suas clientes agendam quando quiserem, mesmo de madrugada.</span
+            >
+          </div>
+
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-chat-left-text"></i>
+            <h3>Menos mensagens no WhatsApp</h3>
+            <span class="delicate"
+              >Pare de responder a mesma pergunta dezenas de vezes por
+              dia.</span
+            >
+          </div>
+
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-person"></i>
+            <h3>Menos faltas</h3>
+            <span class="delicate"
+              >Lembretes automáticos fazem suas clientes comparecerem.</span
+            >
+          </div>
+
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-grid"></i>
+            <h3>Agenda organizada</h3>
+            <span class="delicate"
+              >Tudo no lugar, sem confusão, sem horários duplicados.</span
+            >
+          </div>
+
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-graph-up-arrow"></i>
+            <h3>Mais agendamentos</h3>
+            <span class="delicate"
+              >Clientes agendam na hora, sem esperar sua resposta.</span
+            >
+          </div>
+
+          <!-----------------Box----------------->
+          <div data-aos="fade-up" class="boxAdvantage">
+            <i class="bi bi-heart-pulse"></i>
+            <h3>Mais tempo para atender</h3>
+            <span class="delicate"
+              >Foque no que você faz de melhor: cuidar das suas clientes.</span
+            >
+          </div>
+        </div>
+
+        <div class="card2advantage">
+          <h2>Resumindo: você ganha</h2>
+
+          <div class="gridCard2Advantage">
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Tempo</span>
+            </div>
+
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Organização</span>
+            </div>
+
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Clientes</span>
+            </div>
+
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Dinheiro</span>
+            </div>
+
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Tranquilidade</span>
+            </div>
+
+            <!----------------card----------------->
+            <div data-aos="fade-up" class="cardCard2Advantage">
+              <i class="bi bi-check"></i>
+              <span>Profissionalismo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!--target audience/ publico alvo-->
+      <!---------------------------------------->
+      <section id="targetAudience">
+        <div data-aos="fade-up" class="infoPain">
+          <i class="bi bi-info-circle"></i>
+          <span>Você se identifica?</span>
+        </div>
+
+        <h2 data-aos="fade-up">
+          Esse sistema é <span class="bold">perfeito para você se...</span>
+        </h2>
+
+        <div class="gridTA">
+          <!------------------CARD----------------->
+          <div data-aos="fade-up" class="cardTA">
+            <i class="bi bi-building"></i>
+            <h3>Clínicas de Estética</h3>
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Clínicas com uma ou mais profissionais</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Que atendem por horário marcado</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Que querem se profissionalizar</span>
+            </div>
+          </div>
+
+          <!------------------CARD----------------->
+          <div data-aos="fade-up" class="cardTA">
+            <i class="bi bi-person"></i>
+            <h3>Esteticistas</h3>
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Profissionais autônomas</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Que trabalham sozinhas ou com equipe</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Que querem mais organização</span>
+            </div>
+          </div>
+
+          <!------------------CARD----------------->
+          <div data-aos="fade-up" class="cardTA">
+            <i class="bi bi-people"></i>
+            <h3>Outros profissionais</h3>
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Massoterapeutas</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Micropigmentadoras</span>
+            </div>
+
+            <!--lista-->
+            <div class="listaI">
+              <i class="bi bi-check"></i>
+              <span>Qualquer serviço com agendamento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="msgTA">
+          e você trabalha com horário marcado e quer mais tempo e organização,
+          esse sistema foi feito para você.
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!-- CTA /  Chamada pra ação-->
+      <!---------------------------------------->
+      <section id="cta">
+        <div data-aos="fade-up" class="caixaCta">
+          <h2>
+            Pronta para ter uma
+            <span class="boldCta">clínica mais organizada?</span>
+          </h2>
+          <p class="delicateCta">
+            Veja como o sistema funciona na prática e descubra como ele pode
+            transformar a rotina da sua clínica.
+          </p>
+
+          <div class="flexCtaInter">
+            <div>
+              <i class="bi bi-calendar"></i>
+              <span>Demonstração gratuita</span>
+            </div>
+
+            <div>
+              <i class="bi bi-shield"></i>
+              <span>Sem compromisso</span>
+            </div>
+
+            <div>
+              <i class="bi bi-clock"></i>
+              <span>15 minutos</span>
+            </div>
+          </div>
+
+          <button
+            onclick="window.open('https://app.gptmaker.ai/widget/3ED5EDF04D3DA3CC137A3E9592E7D505/iframe', '_blank')"
+          >
+            Quero ver como funciona na prática
+          </button>
+
+          <span>Atendimento consultivo e personalizado</span>
+        </div>
+      </section>
+
+      <!---------------------------------------->
+      <!-- footer /  rodape  -->
+      <!---------------------------------------->
+      <footer class="footer-minimal">
+        <div class="footer-container">
+          <div class="footer-logo">
+            <span class="logo-icon">✨</span>
+            <strong>SempreApp</strong>
+          </div>
+
+          <p class="footer-description">
+            Sistema de agendamento automático com inteligência artificial para
+            clínicas de estética.
+          </p>
+
+          <button
+            class="btn-demo"
+            onclick="window.open('https://app.gptmaker.ai/widget/3ED5EDF04D3DA3CC137A3E9592E7D505/iframe', '_blank')"
+          >
+            Quero ver como funciona na prática
+          </button>
+
+          <hr class="footer-divider" />
+
+          <p class="footer-copy">
+            &copy; 2026 AgendaIA. Todos os direitos reservados.
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <!--IMPORTAÇÃO IFRAME AGENTE DE IA-->
+    <iframe
+      src="https://app.gptmaker.ai/widget/3ED5EDF04D3DA3CC137A3E9592E7D505/iframe"
+      width="100%"
+      style="height: 100%; min-height: 700px; display: none"
+      allow="microphone;"
+      frameborder="0"
+    >
+    </iframe>
+
+    <script
+      async
+      src="https://app.gptmaker.ai/widget/3ED5EDF04D3DA3CC137A3E9592E7D505/float.js"
+    ></script>
+
+    <!--IMPORTAÇÃO BIBLIOTECA AOS ANIMATION-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
